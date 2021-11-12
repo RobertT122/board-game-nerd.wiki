@@ -22,10 +22,10 @@ TLDR
 ### 5. Search for Games (11/26/2021, 1 day)
 * Users can search for a game and go to that games page
 
-### 6. User Profile and Lists (11/28/2021, 2 days)
+### 6. User Profile and Lists (11/27/2021, 2 days)
 * Users can create their own lists
 * Users can make profile public/private
 * Users can visit other user profiles
 * Profile links all users ratings and lists
 
-### 7. Production README (11/30/2021)
+### 7. Production README (11/29/2021, .5 days)
