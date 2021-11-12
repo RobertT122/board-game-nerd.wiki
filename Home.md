@@ -2,4 +2,4 @@ Welcome to the Board Game Nerd wiki!
 # Board Game Nerd Design Documents
 
 * [MVP list](https://github.com/RobertT122/board-game-nerd/wiki/MVP-list)
-* Schema
+* [Schema](https://github.com/RobertT122/board-game-nerd/wiki/schema)
