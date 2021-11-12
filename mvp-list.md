@@ -28,4 +28,4 @@ TLDR
 * Users can visit other user profiles
 * Profile links all users ratings and lists
 
-### 7. Production README (
+### 7. Production README (11/30/2021)
