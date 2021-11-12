@@ -1,6 +1,6 @@
 # MVP List
 
-TLDR
+Board Game Nerd, a clone of Board Game Geek, is a web app that allows users to track the popularity of board games and add their opinions and ratings about the games they play.
 
 ### 1. Hosting on Heroku (11/19/2021)
 
@@ -29,3 +29,11 @@ TLDR
 * Profile links all users ratings and lists
 
 ### 7. Production README (11/29/2021, .5 days)
+
+
+#### BONUS
+* Game rank position tracking (shows the change in position in a games ranking over a specified time frame)
+* User posts (Allow Users to create posts visible on their profiles)
+* Upload photos (Allow Users to upload photos to game pages)
+* Add external pricing links to Game page (live ebay and amazon pricing)
+* Link Users with subscriptions
