@@ -25,10 +25,10 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `designer_id` references `designer`
+* `designer_id` references `designers`
 * index on `designer_id`
 
-### `designer`
+### `designers`
 | column name | data type | details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key |
@@ -48,7 +48,28 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `user_id` references `user`
-* `game_id` references `game`
+* `user_id` references `users`
+* `game_id` references `games`
 * index on `[:game_id, :user_id], unique: true]`
 
+### `tags`
+| column name | data type | details |
+|----------|:-------------:|------:|
+| `id` |  integer | not null, primary key |
+| `name` | string | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+### `game_tags`
+
+| column name | data type | details |
+|----------|:-------------:|------:|
+| `id` |  integer | not null, primary key |
+| `tag_id` | integer | not null, indexed, foreign key |
+| `game_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `tag_id` references `tags`
+* `game_id` references `games`
+* index on `[:game_id, :tag_id], unique: true]`
