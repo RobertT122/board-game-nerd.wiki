@@ -1,1 +1,31 @@
 # MVP List
+
+TLDR
+
+### 1. Hosting on Heroku (11/19/2021)
+
+### 2. Account creation, login, guest/demo login (11/20/2021, 2 days)
+* Users can sign up, sign in, and log out
+* Users can use the demo login to try the site
+* Certain features will be locked behind user login (adding a rating)
+
+### 3. Games and Ratings (11/22/2021, 2 days)
+* Users can visit the pages of games
+* Users can add ratings to game pages
+* Users can view other users' ratings
+* Game rating changes dynamically depending on user ratings
+
+### 4. Lists and Tags (11/24/2021, 2 days)
+* Users can view lists of games ranked by overall rating
+* Users can view lists filtered by games with certain tags
+
+### 5. Search for Games (11/26/2021, 1 day)
+* Users can search for a game and go to that games page
+
+### 6. User Profile and Lists (11/28/2021, 2 days)
+* Users can create their own lists
+* Users can make profile public/private
+* Users can visit other user profiles
+* Profile links all users ratings and lists
+
+### 7. Production README (
