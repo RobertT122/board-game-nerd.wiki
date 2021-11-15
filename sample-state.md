@@ -23,7 +23,7 @@
       },
       4: {
         id: 4,
-        name: "Ethnos"
+        name: "Ethnos",
         description: "Build Bands of  Giants, merfolk, haflings and many other mythical creatures"
         designer_id: 1
       },
@@ -36,8 +36,8 @@
     },
     designers: {
       1: {
-        id: 1
-        name: "Paolo Mori"
+        id: 1,
+        name: "Paolo Mori",
       },
       2: {
         id: 2,
@@ -50,7 +50,7 @@
         rating: 8,
         body: "Game is good",
         user_id: 11,
-        game_id: 2
+        game_id: 2,
       },
       19: {
         id: 19,
@@ -63,11 +63,11 @@
   },
   ui: {
     loading: true/false,
-    modal: true/false
+    modal: true/false,
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    review: ["Review requires a rating"]
+    review: ["Review requires a rating"],
   },
   session: { currentUserId: 25 }
 }
