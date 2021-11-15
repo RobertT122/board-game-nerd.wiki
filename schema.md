@@ -37,7 +37,7 @@
 | `updated_at` | datetime | not null |
 
 
-### `review`
+### `reviews`
 | column name | data type | details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key |
