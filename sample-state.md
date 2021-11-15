@@ -10,7 +10,14 @@
         id: 25,
         username: "euro_gamer34",
       }
-    }
+    },
+    list: {
+    },
+    games: {
+    },
+    tags: {
+    },
+    
   },
   ui: {
     loading: true/false,
