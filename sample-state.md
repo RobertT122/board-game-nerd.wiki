@@ -24,7 +24,7 @@
       4: {
         id: 4,
         name: "Ethnos",
-        description: "Build Bands of  Giants, merfolk, haflings and many other mythical creatures"
+        description: "Build Bands of  Giants, merfolk, haflings and many other mythical creatures",
         designer_id: 1
       },
       5: {
