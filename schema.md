@@ -21,18 +21,8 @@
 | `id` |  integer | not null, primary key |
 | `name` | string | not null |
 | `description` | string | not null |
-| `designer_id` | string | not null, indexed, foreign key |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-
-* `designer_id` references `designers`
-* index on `designer_id`
-
-### `designers`
-| column name | data type | details |
-|----------|:-------------:|------:|
-| `id` |  integer | not null, primary key |
-| `name` | string | not null |
+| `designer_name` | string | not null, indexed, foreign key |
+| `image_url | string | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -52,7 +42,7 @@
 * `game_id` references `games`
 * index on `[:game_id, :user_id], unique: true]`
 
-### `tags`
+### `filters`
 | column name | data type | details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key |
@@ -60,16 +50,16 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-### `game_tags`
+### `game_filters`
 
 | column name | data type | details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key |
-| `tag_id` | integer | not null, indexed, foreign key |
+| `filter_id` | integer | not null, indexed, foreign key |
 | `game_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `tag_id` references `tags`
+* `filter_id` references `filters`
 * `game_id` references `games`
 * index on `[:game_id, :tag_id], unique: true]`
