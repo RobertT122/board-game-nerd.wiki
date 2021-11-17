@@ -22,7 +22,7 @@
 | `name` | string | not null |
 | `description` | string | not null |
 | `designer_name` | string | not null, indexed, foreign key |
-| `image_url | string | |
+| `image_url` | string | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
