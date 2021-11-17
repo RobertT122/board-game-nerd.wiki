@@ -9,11 +9,11 @@ Board Game Nerd, a clone of Board Game Geek, is a web app that allows users to t
 * Users can use the demo login to try the site
 * Certain features will be locked behind user login (adding a rating)
 
-### 3. Games 
+### 3. Games (11/22/2021, 1 day)
 * Users can visit the pages of games
 * Game page shows the user an image, the designer, and the description
 
-### 4. Ratings (11/22/2021, 2 days) 
+### 4. Ratings (11/23/2021, 1.5 days) 
 * Users can add ratings to game pages
 * Users can view other users' ratings
 * Game rating changes dynamically depending on user ratings
@@ -25,7 +25,7 @@ Board Game Nerd, a clone of Board Game Geek, is a web app that allows users to t
 ### 5. Search for Games (11/26/2021, 1 day)
 * Users can search for a game and go to that games page
 
-### 7. Production README (11/29/2021, .5 days)
+### 7. Production README (11/27/2021, .5 days)
 
 _______________________________________________
 
