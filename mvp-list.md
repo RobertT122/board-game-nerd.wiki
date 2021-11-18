@@ -32,7 +32,7 @@ _______________________________________________
 
 #### BONUS
 * Game rank position tracking (shows the change in position in a games ranking over a specified time frame)
-* ### User Profile and Lists (11/27/2021, 2 days)
+* ### User Profile and Lists
   * Users can create their own lists
   * Users can make profile public/private
   * Users can visit other user profiles
