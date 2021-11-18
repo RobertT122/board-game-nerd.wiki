@@ -9,7 +9,7 @@
 * `/games/page/:gameId`
   * `GameShow`
     * `GameDetails`
-    * `ReviewForm`/`EditForm`
+    * `ReviewForm`/`CurrentUserReview`
     * `GameReviews`
 * `/games/list/:category_id`
   * `GamesList`
