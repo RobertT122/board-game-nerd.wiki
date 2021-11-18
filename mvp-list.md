@@ -30,10 +30,10 @@ Board Game Nerd, a clone of Board Game Geek, is a web app that allows users to t
 
 _______________________________________________
 
-#### BONUS
-* #### Game rank position tracking
+### BONUS
+* ### Game rank position tracking
   * shows the change in position in a games ranking over a specified time frame
-* ##### User Profile and Lists
+* #### User Profile and Lists
   * Users can create their own lists
   * Users can make profile public/private
   * Users can visit other user profiles
