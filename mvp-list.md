@@ -17,6 +17,7 @@ Board Game Nerd, a clone of Board Game Geek, is a web app that allows users to t
 * Users can add ratings to game pages
 * Users can view other users' ratings
 * Game rating changes dynamically depending on user ratings
+* CRUD options
 
 ### 4. Lists and Tags (11/24/2021, 2 days)
 * Users can view lists of games ranked by overall rating
