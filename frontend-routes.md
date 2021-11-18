@@ -1,1 +1,16 @@
-frontend routes
+## Frontend Routes
+
+* `/`
+  * `Home`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/games/page/:gameId`
+  * `GameShow`
+    * `GameDetails`
+    * `ReviewForm`/`EditForm`
+    * `GameReviews`
+* `/games/list/:category_id`
+  * `GamesList`
+    * `List Item`
