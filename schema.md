@@ -42,7 +42,7 @@
 * `game_id` references `games`
 * index on `[:game_id, :user_id], unique: true]`
 
-### `filters`
+### `categories`
 | column name | data type | details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key |
@@ -50,16 +50,16 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-### `game_filters`
+### `game_categories`
 
 | column name | data type | details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key |
-| `filter_id` | integer | not null, indexed, foreign key |
+| `category_id` | integer | not null, indexed, foreign key |
 | `game_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `filter_id` references `filters`
+* `category_id` references `categories`
 * `game_id` references `games`
 * index on `[:game_id, :tag_id], unique: true]`
