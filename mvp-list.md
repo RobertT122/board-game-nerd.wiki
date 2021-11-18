@@ -33,12 +33,15 @@ _______________________________________________
 ### BONUS
 * ### Game rank position tracking
   * shows the change in position in a games ranking over a specified time frame
-* #### User Profile and Lists
+* ### User Profile and Lists
   * Users can create their own lists
   * Users can make profile public/private
   * Users can visit other user profiles
   * Profile links all users ratings and lists
-* User posts (Allow Users to create posts visible on their profiles)
-* Upload photos (Allow Users to upload photos to game pages)
-* Add external pricing links to Game page (live ebay and amazon pricing)
-* Link Users with subscriptions
+* ### User posts
+  * Allow Users to create posts visible on their profiles)
+* ### Upload photos 
+  * Allow Users to upload photos to game pages
+* ### Add external pricing links to Game page 
+  * live ebay and amazon pricing
+* ### Link Users with subscriptions
