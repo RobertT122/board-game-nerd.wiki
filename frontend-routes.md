@@ -3,6 +3,7 @@
 * `/`
   * `Home`
   * `CategoriesList`
+    * `CategoryItem`
 * `/login`
   * `SessionForm`
 * `/signup`
