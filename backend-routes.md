@@ -22,3 +22,6 @@
 * `POST /api/reviews/` - creates a new review
 * `PATCH /api/reviews/:id` - updates an existing review
 * `DELETE /api/reviews/:id` - deletes an existing review
+
+### `categories`
+* `GET /api/categories` - retrieves all categories
