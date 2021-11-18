@@ -12,7 +12,7 @@
       }
     },
     list: {
-      game_ids: [4, 2, 5],
+      gameIds: [4, 2, 5],
       category_id: 7,
     },
     games: {
