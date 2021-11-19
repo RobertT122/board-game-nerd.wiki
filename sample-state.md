@@ -21,21 +21,21 @@
         name: "Settlers of Catan",
         description: "A game about colonizing the land of Catan",
         designer: "Klaus Teuber",
-        imgUrl: "/games/2.png"
+        imgUrl: "games/img2.png"
       },
       4: {
         id: 4,
         name: "Ethnos",
         description: "Build Bands of  Giants, merfolk, haflings and many other mythical creatures",
         designer: "Paolo Mori",
-        imgUrl: "/games/4.png"
+        imgUrl: "games/img4.png"
       },
       5: {
         id: 5,
         name: "Blitzkreig",
         description: "Recreate WW2 in 20 minutes",
         designer: "Paolo Mori",
-        imgUrl: "/games/5.png"
+        imgUrl: "games/img5.png"
       }
     },
     reviews: {
