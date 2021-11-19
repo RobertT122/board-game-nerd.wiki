@@ -20,13 +20,15 @@
         id: 2,
         name: "Settlers of Catan",
         description: "A game about colonizing the land of Catan",
-        designer: "Klaus Teuber"
+        designer: "Klaus Teuber",
+        imgUrl: "/games/2.png"
       },
       4: {
         id: 4,
         name: "Ethnos",
         description: "Build Bands of  Giants, merfolk, haflings and many other mythical creatures",
-        designer: "Paolo Mori"
+        designer: "Paolo Mori",
+        imgUrl: "/games/4.png"
       },
       5: {
         id: 5,
