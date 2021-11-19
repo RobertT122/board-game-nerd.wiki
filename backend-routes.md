@@ -18,7 +18,6 @@
 
 ### `reviews`
 * `GET /api/reviews/` - retrieves all the reviews for a certain game (filtered by `data`/`params`)
-* `GET /api/review/:id` - retrieves 
 * `POST /api/reviews/` - creates a new review
 * `PATCH /api/reviews/:id` - updates an existing review
 * `DELETE /api/reviews/:id` - deletes an existing review
