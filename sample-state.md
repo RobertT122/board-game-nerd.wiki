@@ -34,7 +34,7 @@
         id: 5,
         name: "Blitzkreig",
         description: "Recreate WW2 in 20 minutes",
-        designer: "Paolo Mori"
+        designer: "Paolo Mori",
         imgUrl: "/games/5.png"
       }
     },
