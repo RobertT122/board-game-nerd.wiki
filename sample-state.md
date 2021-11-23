@@ -57,7 +57,7 @@
   },
   ui: {
     loading: true/false,
-    modal: true/false,
+    modal: null/'login'/'review',
   },
   errors: {
     login: ["Incorrect username/password combination"],
