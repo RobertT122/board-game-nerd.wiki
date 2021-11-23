@@ -13,6 +13,6 @@
     * `GameDetails`
     * `ReviewForm`/`CurrentUserReview`
     * `GameReviews`
-* `/games/list/:category_id`
+* `/games/list/:category_name`
   * `GamesList`
     * `List Item`
