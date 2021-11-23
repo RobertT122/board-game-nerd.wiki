@@ -19,14 +19,16 @@
 | column name | data type | details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key |
-| `name` | string | not null |
+| `name` | string | not null, indexed, unique|
 | `description` | string | not null |
-| `designer_name` | string | not null, indexed, foreign key |
+| `designer_name` | string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+index on `name, unique: true`
+index on `designer_name`
 
-### `reviews`
+`### `reviews`
 | column name | data type | details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key |
