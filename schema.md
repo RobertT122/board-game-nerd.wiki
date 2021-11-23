@@ -28,7 +28,7 @@
 index on `name, unique: true`
 index on `designer_name`
 
-`### `reviews`
+### `reviews`
 | column name | data type | details |
 |----------|:-------------:|------:|
 | `id` |  integer | not null, primary key |
