@@ -8,11 +8,11 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/games/page/:gameId`
+* `/games/:game_name`
   * `GameShow`
     * `GameDetails`
     * `ReviewForm`/`CurrentUserReview`
     * `GameReviews`
-* `/games/list/:category_name`
+* `/list/:category_name`
   * `GamesList`
     * `List Item`
